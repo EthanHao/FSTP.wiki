@@ -9,4 +9,4 @@ As a tcp server, the basical requirements are mainly as following
 * reporting status data to the management platform periodically (required)  
 
 ###2. Basic Thread and Process Model
-![alt text](/wiki/es_thread.png)
+[[https://github.com/EthanHao/FSTP/blob/master/Wiki/es_thread.png|alt=thread]]
