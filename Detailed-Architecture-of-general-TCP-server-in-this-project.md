@@ -10,3 +10,6 @@ As a tcp server, the basical requirements are mainly as following
 
 ###2. Basic Thread and Process Model
 [[https://github.com/EthanHao/FSTP/blob/master/Wiki/es_thread.png|alt=thread]]
+
+###3. Basic Class Diagram
+[[https://github.com/EthanHao/FSTP/blob/master/Wiki/server_class-diagram.png|alt=thread]]
